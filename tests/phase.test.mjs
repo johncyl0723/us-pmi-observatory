@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {siteData,vintages} from '../lib/site-data.mjs';
-import {PHASES,phaseOf,fromPmi,at,lastMonth,since} from '../site/phase.mjs';
+import {PHASES,phaseOf,fromPmi,at,lastMonth,since} from '../site/phase.js';
 const S=(...v)=>({start:0,v}),flat=(n,x)=>Array(n).fill(x);
 test('direction of demand and inventory gives the four phases; flat counts as falling',()=>{
  assert.deepEqual([[1,1],[-1,1],[-1,-1],[1,-1],[0,0]].map(([d,g])=>PHASES[phaseOf(d,g)]),['主動補庫存','被動補庫存','主動去庫存','被動去庫存','主動去庫存']);

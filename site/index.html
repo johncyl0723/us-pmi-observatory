@@ -81,7 +81,7 @@ main>section,main>.g3{margin-top:48px}.c{background:none;border:0;border-top:1px
 <main id="app"><p>載入資料中…</p></main></div>
 <footer><div class="w"><p id="chk"></p><p>階段判讀是本站研究規則，不是官方分類，也不是投資建議。歷史月份使用最新修訂資料，不是當時的發布值。</p></div></footer>
 <script type="module">
-const {PHASES,fromPmi,fromOfficial,deflate,at,lastMonth,since}=await import('./phase.mjs');
+const {PHASES,fromPmi,fromOfficial,deflate,at,lastMonth,since}=await import('./phase.js');
 let raw,Q,MAX,E,f4='pmi';
 const $=i=>document.getElementById(i),app=$('app');
 const M=s=>+s.slice(0,4)*12+ +s.slice(5)-1,ym=m=>`${Math.floor(m/12)}-${String(m%12+1).padStart(2,'0')}`,mo=m=>`${m%12+1} 月`,zh=m=>`${Math.floor(m/12)} 年 ${m%12+1} 月`;
