@@ -13,7 +13,8 @@
 | 路徑 | 內容 |
 | --- | --- |
 | `state/state.json` | 目前資料、分析與歷史版本。過去的版本可從 git 紀錄取回 |
-| `dashboard.html` | 網頁樣板 |
+| `site/` | 網頁（五個分頁）與圖檔 |
+| `dashboard.html` | 2026-12-22 以前的舊版網頁，已不發布，保留備查 |
 | `lib/` | 資料來源、檢查與判讀規則 |
 | `refresh.mjs` | 更新一次資料 |
 | `build-static.mjs` | 產生 `dist/` 靜態網站 |
@@ -22,4 +23,4 @@
 
 ## 資料來源
 
-FRED（37 組）、ISM 於 PR Newswire 發布的月報（2 組）、S&P Global 美國 PMI 初值與終值（2 組，取自 Trading Economics 的公開轉述，並非 S&P 直接授權）。美國服飾進口為 Census FT900 的固定快照，不會自動更新。數據權利屬原發布機構，本站僅供研究參考。
+FRED（37 組）、ISM 於 PR Newswire 發布的月報（2 組，另讀取製造業 18 個產業的增減名單）、S&P Global 美國 PMI 初值與終值（2 組，取自 Trading Economics 的公開轉述，並非 S&P 直接授權）。美國服飾進口為 Census FT900 的固定快照，不會自動更新。首頁的公布日取自 ISM 與 Census 的 2027 年表，寫在 `site/index.html` 的 `CAL`，2027 年底前需補上新年度。數據權利屬原發布機構，本站僅供研究參考。

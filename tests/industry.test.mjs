@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {INDUSTRIES as I,parseIndustries,updateIndustry} from '../lib/industry.mjs';
-import {siteData} from '../lib/site-data.mjs';
+import {siteData,vintages} from '../lib/site-data.mjs';
 const state=JSON.parse(readFileSync('state/state.json')),want=state.industry;
 const W=['no','one','two','three','four','five','six','seven','eight','nine'];
 const n=a=>W[a.length]??a.length,l=a=>a.map((c,i)=>(i&&i===a.length-1?'and ':'')+I[c].replace('&','&amp;')).join('; ');
@@ -28,11 +28,21 @@ test('a list that disagrees with its stated count is refused',()=>{
 });
 test('a failed report keeps the saved lists',async()=>{
  const saved={'2026-10':want['2026-10']};
- const bad=await updateIndustry(state,saved,async()=>new Response('x',{status:503}));assert.deepEqual(bad.industry,saved);assert.match(bad.issue,/503/);
- const month=state.data.queries.pmi_m.rows.map(r=>r.date).sort().at(-1).slice(0,7);
- if(month==='2026-11'){const ok=await updateIndustry(state,saved,async()=>new Response(report(want['2026-11'],'November')));assert.equal(ok.added,'2026-11')}
+ const bad=await updateIndustry(state,saved,async()=>new Response('x',{status:503}));assert.deepEqual(bad.industry,saved);assert.match(bad.result,/503/);
+ const now=structuredClone(state);now.data.queries.pmi_m.rows=now.data.queries.pmi_m.rows.filter(r=>r.date<='2026-11-01');
+ const live=async()=>new Response(report(want['2026-11'],'November'));
+ const added=await updateIndustry(now,saved,live);assert.match(added.result,/已新增/);assert.deepEqual(added.industry['2026-11'],want['2026-11']);
+ assert.match((await updateIndustry(now,want,live)).result,/核對一致/);
 });
 test('site data carries every series and the industry lists',()=>{
- const d=siteData(state);assert.equal(d.find(o=>o.id==='industry').ind,want);
+ const d=siteData(state);assert.deepEqual(d.find(o=>o.id==='industry').ind,want);
  for(const o of d.filter(o=>o.v)){assert.ok(o.v.at(-1)!=null&&o.url,o.id)}
+});
+test('a saved version shows only what was known then',()=>{
+ for(const v of vintages(state)){const d=siteData(state,v),last=Math.max(...Object.keys(d.find(o=>o.id==='pmi_m').m.headline).map(Number));
+  for(const m of Object.keys(d.find(o=>o.id==='industry').ind))assert.ok(Number(m.slice(0,4))*12+Number(m.slice(5))-1<=last)}
+});
+test('page script parses and has one update link',async()=>{
+ const page=readFileSync('site/index.html','utf8'),code=page.match(/<script type="module">([\s\S]*?)<\/script>/)[1];
+ new (Object.getPrototypeOf(async()=>{}).constructor)(code);assert.equal(page.split('@@RUN@@').length,2);assert.ok(!page.includes('樣稿'));
 });
