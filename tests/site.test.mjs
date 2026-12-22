@@ -65,3 +65,9 @@ test('static page has no server-only controls',()=>{
  for(const m of page.matchAll(/<script>([\s\S]*?)<\/script>/g))new Script(m[1]);
  assert.throws(()=>staticPage(html.replace('↻ 更新資料','x'),s,'https://example.org/run'));
 });
+test('month menu ignores log dates; tabs leave the atlas; comparison opens on a shared month',()=>{
+ assert.ok(html.includes("!['refresh_log','analysis_history'].includes(id)"));
+ assert.ok(html.includes("closest?.('.dashboard-tab')"));
+ assert.ok(html.includes("auto: asof==='latest'")&&html.includes('auto&&sharedMonth?sharedMonth:selectedEnd'));
+ assert.ok(!html.includes('進口資料尚待串接'));
+});
