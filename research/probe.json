@@ -1,0 +1,442 @@
+{
+ "out": [
+  {
+   "n": 1,
+   "status": 200,
+   "count": 100,
+   "first": [
+    "/news-releases/ism-reports-economic-improvement-to-continue-in-2027-302969097.html",
+    "/news-releases/services-pmi-at-55-8-november-2026-ism-services-pmi-report-302955892.html",
+    "/news-releases/manufacturing-pmi-at-55-4-november-2026-ism-manufacturing-pmi-report-302952974.html",
+    "/news-releases/ism-names-smithnephew-global-head-of-procurement-jami-bliss-to-board-of-directors-302943420.html"
+   ],
+   "last": [
+    "/news-releases/manufacturing-pmi-at-48-5-june-2024-manufacturing-ism-report-on-business-302186137.html",
+    "/news-releases/hospital-pmi-at-58-4-may-2024-hospital-ism-report-on-business-302166554.html",
+    "/news-releases/ism-welcomes-steve-miller-as-esteemed-chair-of-ism-services-business-survey-committee-302162396.html",
+    "/news-releases/services-pmi-at-53-8-may-2024-services-ism-report-on-business-302163533.html"
+   ],
+   "pmi": 81
+  },
+  {
+   "n": 2,
+   "status": 200,
+   "count": 100,
+   "first": [
+    "/news-releases/manufacturing-pmi-at-48-7-may-2024-manufacturing-ism-report-on-business-302161049.html",
+    "/news-releases/ism-reports-economic-improvement-to-continue-through-2024-302145523.html",
+    "/news-releases/institute-for-supply-management-partners-with-kloopify-to-offer-sustainability-solutions-302141344.html",
+    "/news-releases/hospital-pmi-at-53-5-april-2024-hospital-ism-report-on-business-302137058.html"
+   ],
+   "last": [
+    "/news-releases/services-pmi-at-55-9-may-2022-services-ism-report-on-business-301560637.html",
+    "/news-releases/manufacturing-pmi-at-56-1-may-2022-manufacturing-ism-report-on-business-301558163.html",
+    "/news-releases/economic-growth-to-continue-through-2022-301552874.html",
+    "/news-releases/hospital-pmi-at-56-3-april-2022-hospital-ism-report-on-business-301541424.html"
+   ],
+   "pmi": 76
+  },
+  {
+   "n": 3,
+   "status": 200,
+   "count": 100,
+   "first": [
+    "/news-releases/services-pmi-at-57-1-april-2022-services-ism-report-on-business-301539647.html",
+    "/news-releases/manufacturing-pmi-at-55-4-april-2022-manufacturing-ism-report-on-business-301536612.html",
+    "/news-releases/institute-for-supply-management-announces-2022-r-gene-richter-scholarship-winners-301533504.html",
+    "/news-releases/hospital-pmi-at-50-4-march-2022-hospital-ism-report-on-business-301519328.html"
+   ],
+   "last": [
+    "/news-releases/pmi-at-43-1-may-2020-manufacturing-ism-report-on-business-301068035.html",
+    "/news-releases/supply-management-careers-promising-ism-salary-survey-reveals-wage-and-benefit-growth-301063126.html",
+    "/news-releases/economic-downturn-to-continue-through-2020-301059666.html",
+    "/news-releases/ism-to-release-semiannual-forecast-of-economic-conditions-301058583.html"
+   ],
+   "pmi": 72
+  },
+  {
+   "n": 5,
+   "status": 200,
+   "count": 100,
+   "first": [
+    "/news-releases/thomasnetcom-and-ism-30-under-30-rising-supply-chain-stars-early-nomination-deadline-approaching-300533669.html",
+    "/news-releases/institute-for-supply-management-ism-to-update-requirements-for-cpsm-the-gold-standard-in-real-world-certification-300531577.html",
+    "/news-releases/nmi-at-598-september-non-manufacturing-ism-report-on-business-300530518.html",
+    "/news-releases/pmi-at-608-september-manufacturing-ism-report-on-business-300528595.html"
+   ],
+   "last": [
+    "/news-releases/expert-presenters-to-share-industry-knowledge-and-valuable-insight-at-ism2015-annual-conference-283185091.html",
+    "/news-releases/nmi-at-571-october-non-manufacturing-ism-report-on-business-business-activity-index-at-60-new-orders-index-at-591-employment-index-at-596-281616421.html",
+    "/news-releases/pmi-at-59-october-manufacturing-ism-report-on-business-new-orders-employment-and-production-growing-inventories-growing-supplier-deliveries-slowing-281305831.html",
+    "/news-releases/nmi-at-586-september-non-manufacturing-ism-report-on-business-business-activity-index-at-629-new-orders-index-at-61-employment-index-at-585-278010921.html"
+   ],
+   "pmi": 73
+  },
+  {
+   "n": 8,
+   "status": 200,
+   "count": 0,
+   "first": [],
+   "last": [],
+   "pmi": 0
+  },
+  {
+   "n": 12,
+   "status": 200,
+   "count": 0,
+   "first": [],
+   "last": [],
+   "pmi": 0
+  },
+  {
+   "n": 20,
+   "status": 200,
+   "count": 0,
+   "first": [],
+   "last": [],
+   "pmi": 0
+  }
+ ],
+ "fred": {
+  "A31SNO": [
+   417,
+   "1992-02-01,9777",
+   "2026-10-01,32874"
+  ],
+  "A31STI": [
+   418,
+   "1992-01-01,16961",
+   "2026-10-01,52448"
+  ],
+  "A32SNO": [
+   417,
+   "1992-02-01,13385",
+   "2026-10-01,45506"
+  ],
+  "A32STI": [
+   418,
+   "1992-01-01,25698",
+   "2026-10-01,76193"
+  ],
+  "A33SNO": [
+   417,
+   "1992-02-01,14202",
+   "2026-10-01,46927"
+  ],
+  "A33STI": [
+   418,
+   "1992-01-01,36225",
+   "2026-10-01,107943"
+  ],
+  "A34SNO": [
+   417,
+   "1992-02-01,19538",
+   "2026-10-01,31185"
+  ],
+  "A34STI": [
+   418,
+   "1992-01-01,45630",
+   "2026-10-01,69053"
+  ],
+  "A35SNO": [
+   417,
+   "1992-02-01,6199",
+   "2026-10-01,19132"
+  ],
+  "A35STI": [
+   418,
+   "1992-01-01,12811",
+   "2026-10-01,30178"
+  ],
+  "A36SNO": [
+   417,
+   "1992-02-01,31604",
+   "2026-10-01,119973"
+  ],
+  "A36STI": [
+   418,
+   "1992-01-01,70519",
+   "2026-10-01,194800"
+  ],
+  "A37SNO": [
+   417,
+   "1992-02-01,4025",
+   "2026-10-01,7696"
+  ],
+  "A37STI": [
+   418,
+   "1992-01-01,6497",
+   "2026-10-01,10993"
+  ],
+  "A39SNO": 404,
+  "A39STI": [
+   418,
+   "1992-01-01,13319",
+   "2026-10-01,32425"
+  ],
+  "A11SNO": 404,
+  "A11SVS": [
+   418,
+   "1992-01-01,28677",
+   "2026-10-01,90779"
+  ],
+  "A11STI": [
+   418,
+   "1992-01-01,25599",
+   "2026-10-01,73263"
+  ],
+  "A12SNO": 404,
+  "A12SVS": [
+   418,
+   "1992-01-01,6087",
+   "2026-10-01,19262"
+  ],
+  "A12STI": [
+   418,
+   "1992-01-01,11586",
+   "2026-10-01,34885"
+  ],
+  "A13SNO": 404,
+  "A13SVS": [
+   418,
+   "1992-01-01,4324",
+   "2026-10-01,1983"
+  ],
+  "A13STI": [
+   418,
+   "1992-01-01,6145",
+   "2026-10-01,3554"
+  ],
+  "A14SNO": 404,
+  "A14SVS": [
+   418,
+   "1992-01-01,1877",
+   "2026-10-01,1802"
+  ],
+  "A14STI": [
+   418,
+   "1992-01-01,3301",
+   "2026-10-01,3736"
+  ],
+  "A15SNO": 404,
+  "A15SVS": [
+   418,
+   "1992-01-01,4735",
+   "2026-10-01,818"
+  ],
+  "A15STI": [
+   418,
+   "1992-01-01,7581",
+   "2026-10-01,1981"
+  ],
+  "A16SNO": 404,
+  "A16SVS": [
+   418,
+   "1992-01-01,919",
+   "2026-10-01,387"
+  ],
+  "A16STI": [
+   418,
+   "1992-01-01,1738",
+   "2026-10-01,1146"
+  ],
+  "A21SNO": 404,
+  "A21SVS": [
+   418,
+   "1992-01-01,4616",
+   "2026-10-01,13764"
+  ],
+  "A21STI": [
+   418,
+   "1992-01-01,6508",
+   "2026-10-01,18547"
+  ],
+  "A22SNO": 404,
+  "A22SVS": [
+   418,
+   "1992-01-01,10329",
+   "2026-10-01,19514"
+  ],
+  "A22STI": [
+   418,
+   "1992-01-01,13696",
+   "2026-10-01,21051"
+  ],
+  "A23SNO": 404,
+  "A23SVS": [
+   418,
+   "1992-01-01,6314",
+   "2026-10-01,7394"
+  ],
+  "A23STI": [
+   418,
+   "1992-01-01,6635",
+   "2026-10-01,7813"
+  ],
+  "A24SNO": 404,
+  "A24SVS": [
+   418,
+   "1992-01-01,11704",
+   "2026-10-01,80081"
+  ],
+  "A24STI": [
+   418,
+   "1992-01-01,11008",
+   "2026-10-01,51753"
+  ],
+  "A25SNO": 404,
+  "A25SVS": [
+   418,
+   "1992-01-01,25949",
+   "2026-10-01,90539"
+  ],
+  "A25STI": [
+   418,
+   "1992-01-01,36229",
+   "2026-10-01,131853"
+  ],
+  "A26SNO": 404,
+  "A26SVS": [
+   418,
+   "1992-01-01,8848",
+   "2026-10-01,26040"
+  ],
+  "A26STI": [
+   418,
+   "1992-01-01,12206",
+   "2026-10-01,36459"
+  ],
+  "A27SNO": 404,
+  "A27SVS": [
+   418,
+   "1992-01-01,4619",
+   "2026-10-01,14731"
+  ],
+  "A27STI": [
+   418,
+   "1992-01-01,7991",
+   "2026-10-01,20982"
+  ],
+  "IPG331S": [
+   659,
+   "1972-01-01,113.1676",
+   "2026-11-01,104.1466"
+  ],
+  "IPG332S": [
+   659,
+   "1972-01-01,68.7976",
+   "2026-11-01,96.2928"
+  ],
+  "IPG333S": [
+   659,
+   "1972-01-01,59.1420",
+   "2026-11-01,100.9167"
+  ],
+  "IPG334S": [
+   659,
+   "1972-01-01,0.3475",
+   "2026-11-01,120.0762"
+  ],
+  "IPG335S": [
+   659,
+   "1972-01-01,76.7031",
+   "2026-11-01,106.0911"
+  ],
+  "IPG336S": [
+   659,
+   "1972-01-01,44.1036",
+   "2026-11-01,109.6220"
+  ],
+  "IPG325S": [
+   659,
+   "1972-01-01,51.8264",
+   "2026-11-01,110.5157"
+  ],
+  "IPG326S": [
+   659,
+   "1972-01-01,36.2986",
+   "2026-11-01,91.3374"
+  ],
+  "IPG322S": [
+   659,
+   "1972-01-01,83.4502",
+   "2026-11-01,95.5451"
+  ],
+  "IPG321S": [
+   659,
+   "1972-01-01,81.6284",
+   "2026-11-01,99.5417"
+  ],
+  "IPG327S": [
+   659,
+   "1972-01-01,82.1747",
+   "2026-11-01,94.2637"
+  ],
+  "IPG324S": [
+   659,
+   "1972-01-01,72.1855",
+   "2026-11-01,101.7965"
+  ],
+  "IPG311A2S": [
+   659,
+   "1972-01-01,59.5727",
+   "2026-11-01,97.6449"
+  ],
+  "IPG337S": [
+   659,
+   "1972-01-01,76.6346",
+   "2026-11-01,80.2507"
+  ],
+  "IPG313A4S": [
+   659,
+   "1972-01-01,206.5100",
+   "2026-11-01,84.0081"
+  ],
+  "IPG315A6S": [
+   659,
+   "1972-01-01,667.5741",
+   "2026-11-01,81.1434"
+  ],
+  "IPG323S": [
+   659,
+   "1972-01-01,77.1525",
+   "2026-11-01,81.6263"
+  ],
+  "IPG339S": [
+   659,
+   "1972-01-01,40.7461",
+   "2026-11-01,89.9827"
+  ],
+  "AMTMNO": [
+   417,
+   "1992-02-01,223500",
+   "2026-10-01,685447"
+  ],
+  "AMXTNO": [
+   417,
+   "1992-02-01,191896",
+   "2026-10-01,565474"
+  ],
+  "ADXTNO": [
+   417,
+   "1992-02-01,82931",
+   "2026-10-01,226875"
+  ],
+  "ANXANO": 404,
+  "IPMAN": [
+   659,
+   "1972-01-01,36.6053",
+   "2026-11-01,101.9088"
+  ],
+  "AMTMTI": [
+   418,
+   "1992-01-01,377883",
+   "2026-10-01,981056"
+  ],
+  "PPIDGS": [
+   205,
+   "2009-11-01,100.500",
+   "2026-11-01,160.689"
+  ]
+ }
+}
