@@ -1,0 +1,306 @@
+{
+  "ISRATIO": {
+    "id": "ISRATIO",
+    "label": "整體庫銷比",
+    "units": "ratio",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/ISRATIO",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ISRATIO"
+  },
+  "MNFCTRIRSA": {
+    "id": "MNFCTRIRSA",
+    "label": "製造業庫銷比",
+    "units": "ratio",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/MNFCTRIRSA",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MNFCTRIRSA"
+  },
+  "WHLSLRIRSA": {
+    "id": "WHLSLRIRSA",
+    "label": "批發業庫銷比",
+    "units": "ratio",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/WHLSLRIRSA",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WHLSLRIRSA"
+  },
+  "RETAILIRSA": {
+    "id": "RETAILIRSA",
+    "label": "零售業庫銷比",
+    "units": "ratio",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/RETAILIRSA",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RETAILIRSA"
+  },
+  "BUSINV": {
+    "id": "BUSINV",
+    "label": "整體商業庫存",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/BUSINV",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BUSINV"
+  },
+  "TOTBUSSMSA": {
+    "id": "TOTBUSSMSA",
+    "label": "整體商業銷售",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/TOTBUSSMSA",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=TOTBUSSMSA"
+  },
+  "MNFCTRIMSA": {
+    "id": "MNFCTRIMSA",
+    "label": "製造業庫存",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/MNFCTRIMSA",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MNFCTRIMSA"
+  },
+  "WHLSLRIMSA": {
+    "id": "WHLSLRIMSA",
+    "label": "批發業庫存",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/WHLSLRIMSA",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WHLSLRIMSA"
+  },
+  "RETAILIMSA": {
+    "id": "RETAILIMSA",
+    "label": "零售業庫存",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/RETAILIMSA",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RETAILIMSA"
+  },
+  "AMTMTI": {
+    "id": "AMTMTI",
+    "label": "製造業總庫存",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/AMTMTI",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=AMTMTI"
+  },
+  "AMTMMI": {
+    "id": "AMTMMI",
+    "label": "製造業原材料與用品庫存",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/AMTMMI",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=AMTMMI"
+  },
+  "AMTMWI": {
+    "id": "AMTMWI",
+    "label": "製造業在製品庫存",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/AMTMWI",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=AMTMWI"
+  },
+  "AMTMFI": {
+    "id": "AMTMFI",
+    "label": "製造業製成品庫存",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/AMTMFI",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=AMTMFI"
+  },
+  "AMTMNO": {
+    "id": "AMTMNO",
+    "label": "製造業新訂單",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/AMTMNO",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=AMTMNO"
+  },
+  "AMTMUO": {
+    "id": "AMTMUO",
+    "label": "製造業未完成訂單",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/AMTMUO",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=AMTMUO"
+  },
+  "AMTMVS": {
+    "id": "AMTMVS",
+    "label": "製造業出貨",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/AMTMVS",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=AMTMVS"
+  },
+  "IPMAN": {
+    "id": "IPMAN",
+    "label": "製造業工業生產",
+    "units": "index 2017=100",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/IPMAN",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPMAN"
+  },
+  "MCUMFN": {
+    "id": "MCUMFN",
+    "label": "製造業產能利用率",
+    "units": "percent",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/MCUMFN",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MCUMFN"
+  },
+  "PCEDGC96": {
+    "id": "PCEDGC96",
+    "label": "實質耐久財消費支出",
+    "units": "billion chained 2017 USD, SAAR",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/PCEDGC96",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEDGC96"
+  },
+  "PCENDC96": {
+    "id": "PCENDC96",
+    "label": "實質非耐久財消費支出",
+    "units": "billion chained 2017 USD, SAAR",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/PCENDC96",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCENDC96"
+  },
+  "MRTSIM448USS": {
+    "id": "MRTSIM448USS",
+    "label": "服飾零售庫存",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/MRTSIM448USS",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MRTSIM448USS"
+  },
+  "MRTSIR448USS": {
+    "id": "MRTSIR448USS",
+    "label": "服飾零售庫銷比",
+    "units": "ratio",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/MRTSIR448USS",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MRTSIR448USS"
+  },
+  "MRTSSM448USS": {
+    "id": "MRTSSM448USS",
+    "label": "服飾零售銷售",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/MRTSSM448USS",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MRTSSM448USS"
+  },
+  "I4243IM144SCEN": {
+    "id": "I4243IM144SCEN",
+    "label": "服裝布料及相關用品批發庫存",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/I4243IM144SCEN",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=I4243IM144SCEN"
+  },
+  "S4243SM144SCEN": {
+    "id": "S4243SM144SCEN",
+    "label": "服裝布料及相關用品批發銷售",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/S4243SM144SCEN",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=S4243SM144SCEN"
+  },
+  "R4243IM163SCEN": {
+    "id": "R4243IM163SCEN",
+    "label": "服裝布料及相關用品批發庫銷比",
+    "units": "ratio",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/R4243IM163SCEN",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=R4243IM163SCEN"
+  },
+  "USREC": {
+    "id": "USREC",
+    "label": "NBER衰退指標",
+    "units": "0 or 1",
+    "seasonality": "NSA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/USREC",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=USREC"
+  },
+  "RETAILSMSA": {
+    "id": "RETAILSMSA",
+    "label": "零售業銷售",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/RETAILSMSA",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RETAILSMSA"
+  },
+  "WHLSLRSMSA": {
+    "id": "WHLSLRSMSA",
+    "label": "批發業銷售",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/WHLSLRSMSA",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WHLSLRSMSA"
+  },
+  "MNFCTRSMSA": {
+    "id": "MNFCTRSMSA",
+    "label": "製造業銷售",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/MNFCTRSMSA",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=MNFCTRSMSA"
+  },
+  "DGDSRX1": {
+    "id": "DGDSRX1",
+    "label": "實質商品消費支出",
+    "units": "billion chained 2017 USD, SAAR",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/DGDSRX1",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGDSRX1"
+  },
+  "PCEC96": {
+    "id": "PCEC96",
+    "label": "實質個人消費支出",
+    "units": "billion chained 2017 USD, SAAR",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/PCEC96",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEC96"
+  },
+  "PPIDGS": {
+    "id": "PPIDGS",
+    "label": "最終需求商品生產者物價",
+    "units": "index Nov 2009=100",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/PPIDGS",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPIDGS"
+  },
+  "CPIAPPSL": {
+    "id": "CPIAPPSL",
+    "label": "服飾消費者物價",
+    "units": "index 1982-84=100",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/CPIAPPSL",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAPPSL"
+  },
+  "A15SIS": {
+    "id": "A15SIS",
+    "label": "美國成衣製造庫存／出貨比",
+    "units": "ratio",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/A15SIS",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A15SIS"
+  },
+  "A15STI": {
+    "id": "A15STI",
+    "label": "美國成衣製造庫存",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/A15STI",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A15STI"
+  },
+  "A15SVS": {
+    "id": "A15SVS",
+    "label": "美國成衣製造出貨",
+    "units": "million USD",
+    "seasonality": "SA",
+    "sourceUrl": "https://fred.stlouisfed.org/series/A15SVS",
+    "downloadUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=A15SVS"
+  },
+  "APPAREL_IMPORT_SITC": {
+    "id": "APPAREL_IMPORT_SITC",
+    "label": "美國服飾與衣著配件進口（官方快照）",
+    "units": "million USD",
+    "seasonality": "NSA",
+    "sourceUrl": "https://www.census.gov/foreign-trade/Press-Release/current_press_release/ft900.pdf",
+    "snapshotOnly": true
+  }
+}

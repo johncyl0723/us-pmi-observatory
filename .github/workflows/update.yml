@@ -1,0 +1,62 @@
+name: 更新並發布 PMI 網站
+
+on:
+  schedule:
+    # 23:47 UTC = 07:47 in Taipei. Off the hour, when GitHub's scheduler is less delayed.
+    - cron: '47 23 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - run: node --test
+      - name: 更新資料並重新分析
+        id: refresh
+        if: github.event_name != 'push'
+        # Exit 2 = every source failed. The attempt is still recorded, then the run is failed below.
+        run: |
+          code=0; node refresh.mjs || code=$?
+          if [ "$code" != 0 ] && [ "$code" != 2 ]; then exit "$code"; fi
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+      - name: 保存資料
+        if: github.event_name != 'push'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add state/state.json
+          git commit -m "資料更新 $(TZ=Asia/Taipei date '+%Y-%m-%d %H:%M')"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - run: node build-static.mjs
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v5
+      - name: 全部來源失敗時標示為失敗
+        if: steps.refresh.outputs.code == '2'
+        run: |
+          echo '::error::所有來源都無法讀取，網站沿用舊資料'
+          exit 1
