@@ -2,8 +2,11 @@ name: 更新並發布 PMI 網站
 
 on:
   schedule:
-    # 23:47 UTC = 07:47 in Taipei. Off the hour, when GitHub's scheduler is less delayed.
-    - cron: '47 23 * * *'
+    # 07:17, 07:47, 08:37, 10:17 and 12:17 in Taipei. GitHub can delay or drop a scheduled run,
+    # so the later slots are backups: they stop at the check job once the day's refresh is done.
+    - cron: '17,47 23 * * *'
+    - cron: '37 0 * * *'
+    - cron: '17 2,4 * * *'
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,7 +21,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      due: ${{ steps.due.outputs.due }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - id: due
+        run: node due.mjs | tee -a "$GITHUB_OUTPUT"
+
   publish:
+    needs: check
+    if: github.event_name != 'schedule' || needs.check.outputs.due == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     environment:
