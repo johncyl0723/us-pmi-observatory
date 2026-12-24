@@ -2,11 +2,11 @@ name: 更新並發布 PMI 網站
 
 on:
   schedule:
-    # 07:17, 07:47, 08:37, 10:17 and 12:17 in Taipei. GitHub can delay or drop a scheduled run,
-    # so the later slots are backups: they stop at the check job once the day's refresh is done.
-    - cron: '17,47 23 * * *'
-    - cron: '37 0 * * *'
-    - cron: '17 2,4 * * *'
+    # Hourly from 01:17 to 08:17 in Taipei, plus 10:17 and 12:17. GitHub has started these hours
+    # late and skipped most of them, so they begin early enough to be done by morning. US releases
+    # come out by 23:00 Taipei. The check job stops every run after the day's first success.
+    - cron: '17 17-23 * * *'
+    - cron: '17 0,2,4 * * *'
   workflow_dispatch:
   push:
     branches: [main]
